@@ -14,7 +14,7 @@ export default function Labs() {
         My Node Server GitHub Repository
       </a>
       <br />
-      <a id="wd-server-url" href="https://webdev-server-gvw8.onrender.com">
+      <a id="wd-server-url" href="https://webdev-server-ch6-u7ji.onrender.com">
         My Node Server on Render
       </a>
       <ul>
